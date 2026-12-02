@@ -2832,8 +2832,8 @@
             "kg": 0
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 4,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "time",
@@ -3630,8 +3630,8 @@
             "kg": 0
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -5317,6 +5317,42 @@
           "restSec": 60
         },
         "note": "Stanco"
+      },
+      {
+        "date": "2026-12-02",
+        "day": "Mer",
+        "itemId": "ci_mv7u31o87uxiy",
+        "ctx": "circuit",
+        "name": "Curl hammer",
+        "sets": [
+          {
+            "value": 12,
+            "kg": 17.5
+          },
+          {
+            "value": 12,
+            "kg": 17.5
+          },
+          {
+            "value": 12,
+            "kg": 17.5
+          }
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "repsMax": 14,
+          "durationSec": null,
+          "weight": 10,
+          "loaded": true,
+          "weightStep": 2,
+          "type": "manubri_piedi",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "frenchpresssupanca": [
@@ -5971,6 +6007,42 @@
           "restSec": 60
         },
         "note": "Stanco"
+      },
+      {
+        "date": "2026-12-02",
+        "day": "Mer",
+        "itemId": "ci_mv7u31o87uxiy",
+        "ctx": "circuit",
+        "name": "French press su panca",
+        "sets": [
+          {
+            "value": 12,
+            "kg": 12.5
+          },
+          {
+            "value": 12,
+            "kg": 12.5
+          },
+          {
+            "value": 12,
+            "kg": 12.5
+          }
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "repsMax": 14,
+          "durationSec": null,
+          "weight": 5,
+          "loaded": true,
+          "weightStep": 2,
+          "type": "manubri_panca",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "militarypress": [
@@ -7348,8 +7420,8 @@
             "kg": 10
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -12749,7 +12821,7 @@
       ]
     }
   },
-  "updatedAt": 1796214996891,
+  "updatedAt": 1796215608895,
   "schede": {
     "sc_a": {
       "id": "sc_a",
