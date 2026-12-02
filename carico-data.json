@@ -3618,7 +3618,10 @@
             "value": 20,
             "kg": 0
           },
-          null,
+          {
+            "value": 20,
+            "kg": 0
+          },
           null
         ],
         "fatigue": null,
@@ -12737,7 +12740,7 @@
       ]
     }
   },
-  "updatedAt": 1796214647348,
+  "updatedAt": 1796214723880,
   "schede": {
     "sc_a": {
       "id": "sc_a",
