@@ -9082,10 +9082,13 @@
             "value": 10,
             "kg": 17.5
           },
-          null
+          {
+            "value": 11,
+            "kg": 17.5
+          }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 4,
           "mode": "reps",
@@ -9098,7 +9101,8 @@
           "type": "manubri_panca",
           "perSide": false,
           "restSec": 60
-        }
+        },
+        "note": "Fatica estrema"
       }
     ],
     "latmachinedorsali": [
@@ -13140,7 +13144,7 @@
       ]
     }
   },
-  "updatedAt": 1796382827527,
+  "updatedAt": 1796382953024,
   "schede": {
     "sc_a": {
       "id": "sc_a",
