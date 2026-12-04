@@ -9870,6 +9870,42 @@
           "perSide": false,
           "restSec": 45
         }
+      },
+      {
+        "date": "2026-12-04",
+        "day": "Ven",
+        "itemId": "ex_muqmz3s48x2ug",
+        "ctx": "exercise",
+        "name": "Abductor thigh",
+        "sets": [
+          {
+            "value": 14,
+            "kg": 75
+          },
+          {
+            "value": 14,
+            "kg": 75
+          },
+          {
+            "value": 14,
+            "kg": 75
+          }
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 14,
+          "repsMax": 18,
+          "durationSec": null,
+          "weight": null,
+          "loaded": true,
+          "weightStep": 5,
+          "type": "macchina",
+          "perSide": false,
+          "restSec": 45
+        }
       }
     ],
     "legcurl": [
@@ -13144,7 +13180,7 @@
       ]
     }
   },
-  "updatedAt": 1796382953024,
+  "updatedAt": 1796383134737,
   "schede": {
     "sc_a": {
       "id": "sc_a",
