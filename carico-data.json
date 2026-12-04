@@ -7345,6 +7345,36 @@
           "perSide": false,
           "restSec": 60
         }
+      },
+      {
+        "date": "2026-12-04",
+        "day": "Ven",
+        "itemId": "ci_muqmr5a4byjjm",
+        "ctx": "circuit",
+        "name": "Dead bug con manubri",
+        "sets": [
+          {
+            "value": 13,
+            "kg": 10
+          },
+          null,
+          null
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 15,
+          "repsMax": 15,
+          "durationSec": null,
+          "weight": 8,
+          "loaded": true,
+          "weightStep": 2,
+          "type": "corpo_libero",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "squatsubosuball": [
@@ -12884,7 +12914,7 @@
       ]
     }
   },
-  "updatedAt": 1796379894995,
+  "updatedAt": 1796381080014,
   "schede": {
     "sc_a": {
       "id": "sc_a",
