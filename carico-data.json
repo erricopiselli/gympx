@@ -10331,8 +10331,8 @@
             "kg": 45
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -13257,7 +13257,7 @@
       ]
     }
   },
-  "updatedAt": 1796383815689,
+  "updatedAt": 1796383831048,
   "schede": {
     "sc_a": {
       "id": "sc_a",
@@ -13350,10 +13350,22 @@
       "reason": "no_voglia",
       "text": "",
       "ts": 1796216931252
+    },
+    "ex_muqn0rhlkwzgf|2026-12-04": {
+      "date": "2026-12-04",
+      "itemId": "ex_muqn0rhlkwzgf",
+      "day": "Ven",
+      "keys": [
+        "affondiposterioriconmanubri"
+      ],
+      "name": "Affondi posteriori con manubri",
+      "reason": "no_voglia",
+      "text": "",
+      "ts": 1796383831028
     }
   },
   "recap": {
-    "date": "2026-12-02"
+    "date": "2026-12-04"
   },
   "deload": {
     "lastDeload": "2026-12-04",
