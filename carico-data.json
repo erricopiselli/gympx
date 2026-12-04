@@ -9891,8 +9891,8 @@
             "kg": 75
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 3,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -13180,7 +13180,7 @@
       ]
     }
   },
-  "updatedAt": 1796383134737,
+  "updatedAt": 1796383139513,
   "schede": {
     "sc_a": {
       "id": "sc_a",
