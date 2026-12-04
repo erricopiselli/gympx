@@ -8203,7 +8203,7 @@
             "kg": 25
           }
         ],
-        "fatigue": null,
+        "fatigue": 5,
         "restFb": null,
         "target": {
           "sets": 3,
@@ -8217,7 +8217,8 @@
           "type": "macchina",
           "perSide": false,
           "restSec": 60
-        }
+        },
+        "note": "Fatica estrema"
       }
     ],
     "pushdowntricipitialcavo": [
@@ -8600,9 +8601,12 @@
             "value": 10,
             "kg": 25
           },
-          null
+          {
+            "value": 11,
+            "kg": 25
+          }
         ],
-        "fatigue": null,
+        "fatigue": 5,
         "restFb": null,
         "target": {
           "sets": 3,
@@ -8616,7 +8620,8 @@
           "type": "macchina",
           "perSide": false,
           "restSec": 60
-        }
+        },
+        "note": "Fatica estrema"
       }
     ],
     "spintepancainclinata30pettorali": [
@@ -13061,7 +13066,7 @@
       ]
     }
   },
-  "updatedAt": 1796382108338,
+  "updatedAt": 1796382116092,
   "schede": {
     "sc_a": {
       "id": "sc_a",
