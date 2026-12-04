@@ -8578,6 +8578,36 @@
           "restSec": 60
         },
         "note": "Ho mangiato più carbo e proteine prima e mi è sembrato un po’ meglio"
+      },
+      {
+        "date": "2026-12-04",
+        "day": "Ven",
+        "itemId": "ci_muqmrjyyv1uub",
+        "ctx": "circuit",
+        "name": "Push down tricipiti al cavo",
+        "sets": [
+          {
+            "value": 10,
+            "kg": 25
+          },
+          null,
+          null
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "repsMax": 12,
+          "durationSec": null,
+          "weight": 20,
+          "loaded": true,
+          "weightStep": 2.5,
+          "type": "macchina",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "spintepancainclinata30pettorali": [
@@ -13022,7 +13052,7 @@
       ]
     }
   },
-  "updatedAt": 1796381838567,
+  "updatedAt": 1796381866197,
   "schede": {
     "sc_a": {
       "id": "sc_a",
