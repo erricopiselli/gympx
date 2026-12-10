@@ -13590,7 +13590,7 @@
       ]
     }
   },
-  "updatedAt": 1796907294440,
+  "updatedAt": 1796907301764,
   "schede": {
     "sc_a": {
       "id": "sc_a",
@@ -13695,10 +13695,22 @@
       "reason": "no_voglia",
       "text": "",
       "ts": 1796383831028
+    },
+    "ex_muz6yka3h6iin|2026-12-10": {
+      "date": "2026-12-10",
+      "itemId": "ex_muz6yka3h6iin",
+      "day": "Gio",
+      "keys": [
+        "legpress"
+      ],
+      "name": "Leg press",
+      "reason": "no_voglia",
+      "text": "",
+      "ts": 1796907301737
     }
   },
   "recap": {
-    "date": "2026-12-04"
+    "date": "2026-12-10"
   },
   "deload": {
     "lastDeload": "2026-12-04",
