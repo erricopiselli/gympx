@@ -7536,7 +7536,10 @@
             "value": 15,
             "kg": 10
           },
-          null
+          {
+            "value": 15,
+            "kg": 10
+          }
         ],
         "fatigue": null,
         "restFb": null,
@@ -13356,7 +13359,7 @@
       ]
     }
   },
-  "updatedAt": 1796904970127,
+  "updatedAt": 1796905097979,
   "schede": {
     "sc_a": {
       "id": "sc_a",
