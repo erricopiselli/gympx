@@ -13961,7 +13961,7 @@
       ]
     }
   },
-  "updatedAt": 1796990003902,
+  "updatedAt": 1796990014685,
   "schede": {
     "sc_a": {
       "id": "sc_a",
@@ -14078,10 +14078,22 @@
       "reason": "no_voglia",
       "text": "",
       "ts": 1796907301737
+    },
+    "ex_muqn0rhlkwzgf|2026-12-11": {
+      "date": "2026-12-11",
+      "itemId": "ex_muqn0rhlkwzgf",
+      "day": "Ven",
+      "keys": [
+        "affondiposterioriconmanubri"
+      ],
+      "name": "Affondi posteriori con manubri",
+      "reason": "no_voglia",
+      "text": "",
+      "ts": 1796990014661
     }
   },
   "recap": {
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "deload": {
     "lastDeload": "2026-12-04",
