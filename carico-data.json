@@ -2829,6 +2829,36 @@
           "perSide": false,
           "restSec": 60
         }
+      },
+      {
+        "date": "2026-12-11",
+        "day": "Ven",
+        "itemId": "ci_muqmr5a4byjjm",
+        "ctx": "circuit",
+        "name": "Plank",
+        "sets": [
+          {
+            "value": 60,
+            "kg": 0
+          },
+          null,
+          null
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "time",
+          "repsMin": null,
+          "repsMax": null,
+          "durationSec": 60,
+          "weight": null,
+          "loaded": false,
+          "weightStep": 0,
+          "type": "corpo_libero",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "pallofpress": [
@@ -13620,7 +13650,7 @@
       ]
     }
   },
-  "updatedAt": 1796987412340,
+  "updatedAt": 1796987476498,
   "schede": {
     "sc_a": {
       "id": "sc_a",
