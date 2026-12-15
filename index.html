@@ -572,6 +572,9 @@ html[data-theme="light"]{ --star:#E8A600; --work:#1A73E8; }
 body.ov-open{overflow:hidden;}
 body.ov-mini{padding-bottom:170px;}
 body.ov-mini .fab-container{display:none;}
+/* tastiera aperta: le barre fisse in basso si nascondono, così non salgono a metà schermo coprendo i campi */
+body.kb-open .bottom-nav, body.kb-open .mini-timer, body.kb-open .fab-container{display:none;}
+body.kb-open.ov-mini{padding-bottom:0;}
 .fs-overlay{
   position:fixed;inset:0;z-index:300;background:var(--bg);color:var(--text);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;
@@ -3216,7 +3219,7 @@ function timerHtml(){
 function miniTimerHtml(){
   const t=activeTimer; if(!t) return '';
   return `<div class="mini-timer" role="status">
-    <button class="mini-main" onclick="expandTimer()" aria-label="Apri il timer a tutto schermo"><span class="mini-label">${esc(t.label)}</span><span id="tm-time" class="mini-time">00:00</span></button>
+    <button class="mini-main" onclick="expandTimer()" aria-label="Apri il timer a tutto schermo"><span class="mini-label">${esc(t.label)}${t.name? ' · '+esc(t.name) : ''}</span><span id="tm-time" class="mini-time">00:00</span></button>
     <button class="mini-btn-s" onclick="adjustTimer(15)">+15s</button>
     <button class="mini-btn-s" onclick="skipTimer()">Salta</button>
   </div>`;
@@ -3300,7 +3303,11 @@ function finishTimer(){
   if(t.kind==='work'){ ov=null; renderOverlay(); t.onEnd && t.onEnd(t.total); return; }
   ov={type:'go', next:t.next};
   renderOverlay();
-  setTimeout(()=>{ if(ov && ov.type==='go'){ ov=null; renderOverlay(); } t.onEnd && t.onEnd(); }, 1200);
+  setTimeout(()=>{
+    if(activeTimer) return;   // nel frattempo è partito un altro timer: questo ha finito il suo compito
+    if(ov && ov.type==='go'){ ov=null; renderOverlay(); }
+    t.onEnd && t.onEnd();
+  }, 1200);
 }
 function updateTimerDisplay(){
   if(!activeTimer) return;
@@ -4053,6 +4060,9 @@ function onModalDragCancel(){
 /* ---------- init ---------- */
 (function init(){
   const root=document.createElement('div'); root.id='overlay-root'; document.body.appendChild(root);
+  const isField=el=>matchMedia('(pointer:coarse)').matches && el && el.matches && el.matches('input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea') && !el.closest('.fs-overlay');
+  document.addEventListener('focusin', e=>{ if(isField(e.target)) document.body.classList.add('kb-open'); });
+  document.addEventListener('focusout', ()=>{ setTimeout(()=>{ if(!isField(document.activeElement)) document.body.classList.remove('kb-open'); }, 80); });
   applyTheme(getTheme());
   renderApp();
   autoSyncOnLoad();
