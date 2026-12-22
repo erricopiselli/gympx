@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "activeDay": "Lun",
+  "activeDay": "Mar",
   "items": {
     "ci_muqmr5a4byjjm": {
       "name": "Riscaldamento core",
@@ -14294,7 +14294,7 @@
       ]
     }
   },
-  "updatedAt": 1797858984510,
+  "updatedAt": 1797858993088,
   "schede": {
     "sc_a": {
       "id": "sc_a",
@@ -14423,10 +14423,22 @@
       "reason": "no_voglia",
       "text": "",
       "ts": 1796990014661
+    },
+    "ex_muuzi4mtdow08|2026-12-21": {
+      "date": "2026-12-21",
+      "itemId": "ex_muuzi4mtdow08",
+      "day": "Lun",
+      "keys": [
+        "legpress"
+      ],
+      "name": "Leg press",
+      "reason": "no_voglia",
+      "text": "",
+      "ts": 1797858993065
     }
   },
   "recap": {
-    "date": "2026-12-11"
+    "date": "2026-12-21"
   },
   "deload": {
     "lastDeload": "2026-12-04",
