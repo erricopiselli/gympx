@@ -10363,7 +10363,10 @@
             "value": 10,
             "kg": 60
           },
-          null,
+          {
+            "value": 9,
+            "kg": 60
+          },
           null,
           null
         ],
@@ -14469,7 +14472,7 @@
       ]
     }
   },
-  "updatedAt": 1798029735297,
+  "updatedAt": 1798029836025,
   "schede": {
     "sc_a": {
       "id": "sc_a",
