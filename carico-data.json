@@ -2917,10 +2917,13 @@
             "value": 60,
             "kg": 0
           },
-          null
+          {
+            "value": 60,
+            "kg": 0
+          }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 4,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "time",
@@ -7977,8 +7980,8 @@
             "kg": 12.5
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -8443,10 +8446,13 @@
             "value": 20,
             "kg": 0
           },
-          null
+          {
+            "value": 20,
+            "kg": 0
+          }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 3,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -14396,7 +14402,7 @@
       ]
     }
   },
-  "updatedAt": 1798029139805,
+  "updatedAt": 1798029302009,
   "schede": {
     "sc_a": {
       "id": "sc_a",
