@@ -4879,10 +4879,13 @@
             "value": 12,
             "kg": 10
           },
-          null
+          {
+            "value": 12,
+            "kg": 10
+          }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "ok",
         "target": {
           "sets": 3,
           "mode": "reps",
@@ -14435,7 +14438,7 @@
       ]
     }
   },
-  "updatedAt": 1798029520480,
+  "updatedAt": 1798029626605,
   "schede": {
     "sc_a": {
       "id": "sc_a",
