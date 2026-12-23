@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "activeDay": "Mar",
+  "activeDay": "Mer",
   "items": {
     "ci_muqmr5a4byjjm": {
       "name": "Riscaldamento core",
@@ -14667,7 +14667,7 @@
       ]
     }
   },
-  "updatedAt": 1798031356689,
+  "updatedAt": 1798031373041,
   "schede": {
     "sc_a": {
       "id": "sc_a",
@@ -14808,10 +14808,22 @@
       "reason": "no_voglia",
       "text": "",
       "ts": 1797858993065
+    },
+    "ex_muvhxxo0va96c|2026-12-23": {
+      "date": "2026-12-23",
+      "itemId": "ex_muvhxxo0va96c",
+      "day": "Mar",
+      "keys": [
+        "affondiposterioriconmanubri"
+      ],
+      "name": "Affondi posteriori con manubri",
+      "reason": "no_voglia",
+      "text": "",
+      "ts": 1798031373022
     }
   },
   "recap": {
-    "date": "2026-12-21"
+    "date": "2026-12-23"
   },
   "deload": {
     "lastDeload": "2026-12-04",
