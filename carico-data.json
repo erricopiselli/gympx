@@ -4863,6 +4863,39 @@
           "restSec": 60
         },
         "note": "Fatica estrema"
+      },
+      {
+        "date": "2026-12-23",
+        "day": "Mar",
+        "itemId": "ex_muvhxxo0l17e8",
+        "ctx": "exercise",
+        "name": "Alzate laterali",
+        "sets": [
+          {
+            "value": 10,
+            "kg": 10
+          },
+          {
+            "value": 12,
+            "kg": 10
+          },
+          null
+        ],
+        "fatigue": null,
+        "restFb": null,
+        "target": {
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 12,
+          "repsMax": 16,
+          "durationSec": null,
+          "weight": 5,
+          "loaded": true,
+          "weightStep": 2,
+          "type": "manubri_piedi",
+          "perSide": false,
+          "restSec": 60
+        }
       }
     ],
     "curlhammer": [
@@ -14402,7 +14435,7 @@
       ]
     }
   },
-  "updatedAt": 1798029302009,
+  "updatedAt": 1798029520480,
   "schede": {
     "sc_a": {
       "id": "sc_a",
