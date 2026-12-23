@@ -10376,8 +10376,8 @@
             "kg": 60
           }
         ],
-        "fatigue": null,
-        "restFb": null,
+        "fatigue": 5,
+        "restFb": "short",
         "target": {
           "sets": 4,
           "mode": "reps",
@@ -10390,7 +10390,8 @@
           "type": "macchina",
           "perSide": false,
           "restSec": 60
-        }
+        },
+        "note": "Fatica estrema"
       }
     ],
     "abductorthigh": [
@@ -14478,7 +14479,7 @@
       ]
     }
   },
-  "updatedAt": 1798030030353,
+  "updatedAt": 1798030036289,
   "schede": {
     "sc_a": {
       "id": "sc_a",
